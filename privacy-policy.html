@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy – WordWise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #1a1412;
+      --ink-soft: #5c4f47;
+      --ink-faint: #9c8f88;
+      --paper: #faf8f5;
+      --paper-warm: #f2ede6;
+      --paper-dark: #e8e1d9;
+      --accent: #c0392b;
+      --gold: #b8860b;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    /* Header */
+    header {
+      background: var(--ink);
+      padding: 28px 0 0;
+      text-align: center;
+    }
+
+    .logo-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      background: var(--accent);
+      color: white;
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+    }
+
+    .logo-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: white;
+    }
+
+    .header-rule {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      margin: 0;
+    }
+
+    .header-bottom {
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .header-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: rgba(255,255,255,0.4);
+      font-weight: 500;
+    }
+
+    /* Main */
+    main {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 60px 24px 80px;
+    }
+
+    .page-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 42px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+
+    .effective-date {
+      font-size: 13px;
+      color: var(--ink-faint);
+      margin-bottom: 48px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--paper-dark);
+    }
+
+    .intro {
+      font-size: 16px;
+      line-height: 1.8;
+      color: var(--ink-soft);
+      margin-bottom: 48px;
+      padding: 20px 24px;
+      background: var(--paper-warm);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      background: var(--accent);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    p {
+      color: var(--ink-soft);
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0;
+    }
+
+    ul li {
+      color: var(--ink-soft);
+      padding: 6px 0 6px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--ink-faint);
+    }
+
+    .highlight-box {
+      background: #f0f9f4;
+      border: 1px solid #b8dfc9;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      color: #2d6a4f;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .highlight-box strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(192, 57, 43, 0.3);
+      transition: border-color 0.2s;
+    }
+
+    a:hover { border-bottom-color: var(--accent); }
+
+    /* Footer */
+    footer {
+      background: var(--paper-warm);
+      border-top: 1px solid var(--paper-dark);
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    .footer-inner {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .footer-sub {
+      font-size: 12px;
+      color: var(--ink-faint);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-row">
+      <div class="logo-icon">W</div>
+      <span class="logo-name">WordWise</span>
+    </div>
+    <hr class="header-rule"/>
+    <div class="header-bottom">
+      <span class="header-label">Privacy Policy</span>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title">Privacy Policy</h1>
+    <p class="effective-date">Effective date: May 2025 &nbsp;·&nbsp; Extension version: 1.0</p>
+
+    <p class="intro">
+      WordWise is built with a simple principle: your data is yours. This extension does not collect personal information, does not track your browsing, and does not send anything about you to any server.
+    </p>
+
+    <section>
+      <h2>What data we collect</h2>
+      <p>WordWise does <strong>not</strong> collect any personal data. Specifically, we do not collect:</p>
+      <ul>
+        <li>Your name, email address, or any identifying information</li>
+        <li>Your browsing history or the pages you visit</li>
+        <li>The text content of pages you read</li>
+        <li>Usage analytics, crash reports, or telemetry</li>
+        <li>Any data tied to your Google account or Chrome profile</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Your saved words</h2>
+      <p>When you save a word, WordWise stores the word, its definition, part of speech, and synonyms using <code>chrome.storage.local</code> — Chrome's built-in local storage API.</p>
+      <div class="highlight-box">
+        <strong>Stored locally only</strong>
+        Your saved word list never leaves your device. It is not uploaded to any server, not synced to any cloud service, and not accessible by the extension developer.
+      </div>
+      <p>You can delete any saved word at any time from the Saved tab, or remove all data by uninstalling the extension.</p>
+    </section>
+
+    <section>
+      <h2>Dictionary API requests</h2>
+      <p>When you look up a word, WordWise sends a request to the <a href="https://dictionaryapi.dev" target="_blank" rel="noopener">Free Dictionary API</a> (<code>api.dictionaryapi.dev</code>). This request contains only the word you searched for — nothing else.</p>
+      <ul>
+        <li>No cookies, user IDs, or identifiers are sent</li>
+        <li>No page context or surrounding text is included</li>
+        <li>The Free Dictionary API is a public, open-source service</li>
+      </ul>
+      <p>Please refer to the Free Dictionary API's own privacy policy for details on how they handle requests.</p>
+    </section>
+
+    <section>
+      <h2>Permissions used</h2>
+      <p>WordWise requests the following Chrome permissions, each used only for its stated purpose:</p>
+      <ul>
+        <li><strong>activeTab</strong> — reads your text selection when you click the extension icon, solely to auto-fill the search field</li>
+        <li><strong>scripting</strong> — injects a minimal script to retrieve selected text; does not read or modify page content</li>
+        <li><strong>storage</strong> — saves your word list locally on your device via chrome.storage.local</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Third-party services</h2>
+      <p>WordWise uses Google Fonts (Playfair Display and DM Sans) loaded from <code>fonts.googleapis.com</code> for typography in the popup. This is a standard web font request and carries no user-identifying information beyond a standard HTTP request.</p>
+      <p>No other third-party services, analytics platforms, or advertising networks are used.</p>
+    </section>
+
+    <section>
+      <h2>Children's privacy</h2>
+      <p>WordWise does not knowingly collect data from anyone, including children under the age of 13. Because no data is collected at all, the extension is safe for use by all ages.</p>
+    </section>
+
+    <section>
+      <h2>Changes to this policy</h2>
+      <p>If this privacy policy changes, the updated version will be posted at this URL with a new effective date. Significant changes will also be noted in the extension's version changelog.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about this privacy policy? Reach out via the GitHub repository:</p>
+      <p><a href="https://github.com/oliviagunda/wordwise-vocab-builder" target="_blank" rel="noopener">github.com/oliviagunda/wordwise-vocab-builder</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">WordWise</div>
+      <div class="footer-sub">Vocabulary Builder · Chrome Extension · No data collected, ever.</div>
+    </div>
+  </footer>
+
+</body>
+</html>
