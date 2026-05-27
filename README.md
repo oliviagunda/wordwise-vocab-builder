@@ -16,8 +16,6 @@
   <img src="screenshots/quiz.png" width="30%" alt="Quiz Mode"/>
 </div>
 
-> 📸 *Replace the images above by adding `lookup.png`, `saved.png`, and `quiz.png` to the `screenshots/` folder.*
-
 ---
 
 ## Features
