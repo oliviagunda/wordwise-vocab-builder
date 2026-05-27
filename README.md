@@ -1,14 +1,22 @@
-# WordWise – Vocabulary Builder
-
-> A Chrome extension that helps you learn new words while you browse — look up any word instantly, save it to your personal list, and quiz yourself to actually remember it.
+<div align="center">
+  <img src="icons/icon128.png" width="80" alt="WordWise Logo"/>
+  <h1>WordWise – Vocabulary Builder</h1>
+  <p>A Chrome extension that helps you learn new words while you browse — look up any word instantly, save it to your personal list, and quiz yourself to actually remember it.</p>
+</div>
 
 ---
 
 ## Screenshots
 
-![Lookup](screenshots/lookup.png)
-![Saved Words](screenshots/saved.png)
-![Quiz Mode](screenshots/quiz.png)
+<div align="center">
+  <img src="screenshots/lookup.png" width="30%" alt="Lookup"/>
+  &nbsp;&nbsp;
+  <img src="screenshots/saved.png" width="30%" alt="Saved Words"/>
+  &nbsp;&nbsp;
+  <img src="screenshots/quiz.png" width="30%" alt="Quiz Mode"/>
+</div>
+
+> 📸 *Replace the images above by adding `lookup.png`, `saved.png`, and `quiz.png` to the `screenshots/` folder.*
 
 ---
 
@@ -75,7 +83,7 @@ You can also type any word directly into the search bar inside the popup.
 
 ## Privacy
 
-WordWise does not collect, store, or transmit any personal data. See the full [Privacy Policy](privacy-policy.html).
+WordWise does not collect, store, or transmit any personal data. See the full [Privacy Policy](PRIVACY.md).
 
 ---
 
